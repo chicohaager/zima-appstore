@@ -12,13 +12,13 @@
   "title": "SoulSync",
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "id": "io.github.chicohaager.soulsync",
-  "version": "3.7.0",
+  "version": "3.7.1",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 592046274,
-    "arm64": 578098569
+    "amd64": 694027917,
+    "arm64": 642782603
   }
 }
