@@ -469,7 +469,7 @@ networks:
 x-casaos:
   main: web
   id: io.github.chicohaager.mediacms
-  version: 9.7.0
+  version: 9.8.3
   icon: https://chicohaager.github.io/zima-appstore/apps/io.github.chicohaager.mediacms/assets/icon.png
   title:
     en_US: MediaCMS
