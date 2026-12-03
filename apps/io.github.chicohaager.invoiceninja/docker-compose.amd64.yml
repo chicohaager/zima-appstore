@@ -1,7 +1,7 @@
 name: invoiceninja
 services:
   mysql:
-    image: mysql:8@sha256:f0c7a4430d773ef8433aae82e08cb02ade4a6ad806a18b1610a48a1728fbdfd5
+    image: mysql:8@sha256:8ab06871f85315a16804c7d32308089e969b40760267cac32ba7f7c5e62de090
     restart: unless-stopped
     environment:
       - MYSQL_DATABASE=ninja

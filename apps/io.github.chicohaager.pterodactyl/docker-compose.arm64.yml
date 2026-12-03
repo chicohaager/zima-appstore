@@ -73,7 +73,7 @@ name: pterodactyl
 services:
   # ── database ──────────────────────────────────────────────────────────────
   database:
-    image: mariadb:11@sha256:7a2da0d19d94146a762aa33af163ad0d2506db6a4eb188cac48cec7cf5674d06
+    image: mariadb:11@sha256:84449b541683ad2a9a5c79000aa7b83cc72b075fd8216f6aef18b8622430ef3d
     restart: unless-stopped
     command:
       - --default-authentication-plugin=mysql_native_password
