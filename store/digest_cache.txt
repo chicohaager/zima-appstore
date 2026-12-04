@@ -1,7 +1,7 @@
 boulderbadgedad/soulsync:3.7.1 sha256:5d184dda73a82131d3f34b31c0afe648298bcb5954bfeec67dfdcfe81a5c76ae
 chicohaager/casadrop:2.5.5 sha256:ecf4fe6b4096c817ada3961210343acff31d7ddc9bf2f39d07d8f2cd94d967bb
 chicohaager/craftsuite:1.0.12 sha256:83ea9a1e846926144e9d2a4234504a514bb4b8808f027c91e8f64f17e209cebf
-chicohaager/superfile-web:1.6.1-r1 sha256:09f341b4cb923881c500900fbf6916cae1d941cbb0ad98ac35941be0ca01f833
+chicohaager/superfile-web:1.6.1-r2 sha256:612c2b43036684092097fc113e4e6d5b8559839eab4ae60ad482a7e8f990cee0
 ghcr.io/chicohaager/movies-cast:0.28.0 sha256:b1a55549503917d8ec22a0b905baecd0ba764c5f34e6613cb7ff1e8254168fcd
 ghcr.io/pterodactyl/panel:v1.15.2 sha256:6db3d64d04a24e70f0a8201f21d1bee6d0034dd5d6f0dda2bc858bce17d79f6f
 ghcr.io/pterodactyl/wings:v1.13.5 sha256:4fff0bd4f91dd8e240360048f5562242af8be32c7130724fcb6931f04fd96094
