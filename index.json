@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-03T06:21:32Z",
+  "updated_at": "2026-12-04T06:05:23Z",
   "app_count": 14,
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "apps": [
@@ -126,8 +126,8 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.mediacms/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.mediacms/meta.json",
-      "content_hash": "7e492a30",
-      "version": "9.8.3"
+      "content_hash": "13a6d5e1",
+      "version": "9.8.8"
     },
     {
       "id": "io.github.chicohaager.movies-cast",
