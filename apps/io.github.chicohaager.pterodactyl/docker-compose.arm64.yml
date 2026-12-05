@@ -97,7 +97,7 @@ services:
 
   # ── cache, queue and sessions ─────────────────────────────────────────────
   cache:
-    image: redis:alpine@sha256:95f35d033e2a07b986450bd9c6191fd5ca04adf3a9ff1ba815f087059ee120c8
+    image: redis:alpine@sha256:e34a6e63f254613cf101b0dd559c20c108cab475e3a2f19fc8ddc364445e33fd
     restart: unless-stopped
     environment:
       - TZ=UTC

@@ -14,12 +14,12 @@
   "title": "MediaCMS",
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "id": "io.github.chicohaager.mediacms",
-  "version": "9.8.8",
+  "version": "9.9.1",
   "categories": [
     "media"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 618723079
+    "amd64": 621208757
   }
 }

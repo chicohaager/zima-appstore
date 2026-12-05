@@ -287,7 +287,7 @@ services:
           memory: 2GB
           cpus: '2.00'
   redis:
-    image: redis:alpine@sha256:bf33e63600ae8240c9f8b553c8fae427550dae17042bc24b06bbe06d3057c9bc
+    image: redis:alpine@sha256:cb0e32462c8623ecb76f888fce6042cba1266daf5daaae2d4dcff397f97af663
     container_name: mediacms-redis
     restart: unless-stopped
     healthcheck:
@@ -303,7 +303,7 @@ services:
           memory: 512M
           cpus: '1.00'
   migrations:
-    image: mediacms/mediacms:latest@sha256:001cd00d6aa6297f09678b6f6c1933e318ee22756082dc392d8e7fb53e1107b5
+    image: mediacms/mediacms:latest@sha256:96fbd88d964d3e552bdef4f1e754b15873c2182ff1fdd361e72b84d93e635e5f
     container_name: mediacms-migrations
     # Seeds the default avatar before anything serves a page — see "THE MISSING
     # DEFAULT AVATAR" in the header. This is a run-once service, which is exactly
@@ -360,7 +360,7 @@ services:
           memory: 2GB
           cpus: '2.00'
   web:
-    image: mediacms/mediacms:latest@sha256:001cd00d6aa6297f09678b6f6c1933e318ee22756082dc392d8e7fb53e1107b5
+    image: mediacms/mediacms:latest@sha256:96fbd88d964d3e552bdef4f1e754b15873c2182ff1fdd361e72b84d93e635e5f
     container_name: mediacms-web
     # See "THE LOST PORT" in the header. Two edits, both before the server starts:
     #   1. the nginx line, patched in deploy/docker/nginx_http_only.conf — which
@@ -413,7 +413,7 @@ services:
           memory: 4GB
           cpus: '4.00'
   celery_beat:
-    image: mediacms/mediacms:latest@sha256:001cd00d6aa6297f09678b6f6c1933e318ee22756082dc392d8e7fb53e1107b5
+    image: mediacms/mediacms:latest@sha256:96fbd88d964d3e552bdef4f1e754b15873c2182ff1fdd361e72b84d93e635e5f
     container_name: mediacms-celery-beat
     environment:
       - ENABLE_UWSGI=no
@@ -437,7 +437,7 @@ services:
           memory: 1GB
           cpus: '1.00'
   celery_worker:
-    image: mediacms/mediacms:latest@sha256:001cd00d6aa6297f09678b6f6c1933e318ee22756082dc392d8e7fb53e1107b5
+    image: mediacms/mediacms:latest@sha256:96fbd88d964d3e552bdef4f1e754b15873c2182ff1fdd361e72b84d93e635e5f
     container_name: mediacms-celery-worker
     environment:
       - ENABLE_UWSGI=no
@@ -469,7 +469,7 @@ networks:
 x-casaos:
   main: web
   id: io.github.chicohaager.mediacms
-  version: 9.8.8
+  version: 9.9.1
   icon: https://chicohaager.github.io/zima-appstore/apps/io.github.chicohaager.mediacms/assets/icon.png
   title:
     en_US: MediaCMS
