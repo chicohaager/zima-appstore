@@ -165,7 +165,7 @@
 name: soulsync
 services:
   soulsync:
-    image: boulderbadgedad/soulsync:3.7.1@sha256:ca743da96cb43c61ac2c5b85fbedca1ae639bb8e68c403d9650563a64f930540
+    image: boulderbadgedad/soulsync:3.7.2@sha256:2f5786042b19ff10f560d114539179909fa56fa8f2a3cf23fa39a436143b3ea3
     container_name: soulsync-webui
     environment:
       - PUID=1000
@@ -250,7 +250,7 @@ x-casaos:
   main: soulsync
   id: io.github.chicohaager.soulsync
   scheme: http
-  version: 3.7.1
+  version: 3.7.2
   icon: https://chicohaager.github.io/zima-appstore/apps/io.github.chicohaager.soulsync/assets/icon.png
   title:
     en_US: SoulSync
