@@ -115,7 +115,7 @@ services:
 
   # ── the panel (nginx + php-fpm + cron + queue worker, all inside) ─────────
   panel:
-    image: ghcr.io/pterodactyl/panel:v1.15.2@sha256:d6851ba54a3dbcdff72c184d102a7760164a488c70bd9e4510d2f6bc7c8aadfc
+    image: ghcr.io/pterodactyl/panel:v1.15.3@sha256:87a02ea2d573509938a8e57af1f2be023b20883fd79af25256c60b251107d1c8
     restart: unless-stopped
     environment:
       # 1. CHANGE THIS — the address you type in the browser, with the port.
@@ -183,7 +183,7 @@ services:
   # Same image as the panel, but the panel's entrypoint (supervisord) is
   # replaced — this container does its work and exits.
   provision:
-    image: ghcr.io/pterodactyl/panel:v1.15.2@sha256:d6851ba54a3dbcdff72c184d102a7760164a488c70bd9e4510d2f6bc7c8aadfc
+    image: ghcr.io/pterodactyl/panel:v1.15.3@sha256:87a02ea2d573509938a8e57af1f2be023b20883fd79af25256c60b251107d1c8
     restart: on-failure
     environment:
       # 2. CHANGE THESE — the first administrator, created once.
@@ -310,7 +310,7 @@ services:
 
   # ── wings: the daemon that runs the game servers ──────────────────────────
   wings:
-    image: ghcr.io/pterodactyl/wings:v1.13.5@sha256:b460ae291ff86bde53606e935a9e3757ca75737761f03b0f98d9fb38c8ae6816
+    image: ghcr.io/pterodactyl/wings:v1.13.6@sha256:8f90505a1862921a614dfde91c7c7e2c968593779d5ec7b3a20b68e6ce7e42d5
     restart: unless-stopped
     tty: true
     environment:
@@ -372,7 +372,7 @@ networks:
 x-casaos:
   main: panel
   id: io.github.chicohaager.pterodactyl
-  version: 1.15.2
+  version: 1.15.3
   scheme: http
   icon: https://chicohaager.github.io/zima-appstore/apps/io.github.chicohaager.pterodactyl/assets/icon.png
   title:
