@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T06:17:51Z",
+  "updated_at": "2026-12-08T06:11:34Z",
   "app_count": 14,
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "apps": [
@@ -43,8 +43,8 @@
       "thumbnail": "/apps/io.github.chicohaager.craftsuite/assets/photocraft-demo.webp",
       "compose_url": "/apps/io.github.chicohaager.craftsuite/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.craftsuite/meta.json",
-      "content_hash": "ac56851e",
-      "version": "1.0.14"
+      "content_hash": "25e5421f",
+      "version": "1.0.15"
     },
     {
       "id": "io.github.chicohaager.gitea",
@@ -64,7 +64,7 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.gitea/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.gitea/meta.json",
-      "content_hash": "0bc6f4e8",
+      "content_hash": "a0df3834",
       "version": "1.27.3"
     },
     {
@@ -85,7 +85,7 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.invoiceninja/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.invoiceninja/meta.json",
-      "content_hash": "80444cee",
+      "content_hash": "458aa267",
       "version": "5.14.1"
     },
     {
@@ -126,7 +126,7 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.mediacms/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.mediacms/meta.json",
-      "content_hash": "4b711ee6",
+      "content_hash": "5a2f01b0",
       "version": "9.9.3"
     },
     {
