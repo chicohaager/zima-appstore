@@ -95,7 +95,7 @@ services:
     networks:
       - invoiceninja-network
   nginx:
-    image: nginx:alpine@sha256:0479a5870f142f22fef1c11983253f4dee7fb63ed3e5483e751950493cd7812d
+    image: nginx:alpine@sha256:a8fb18930226142341addf4d27fec1a9960d21391d1240e3ece1a2b694624ec8
     restart: unless-stopped
     command:
       - /bin/sh
