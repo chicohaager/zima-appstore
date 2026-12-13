@@ -1,4 +1,4 @@
-boulderbadgedad/soulsync:3.7.2 sha256:aafbabd15f03e2ca2d922e686547c78bb4a63f0befc939f632ff0c28b9fdafd0
+boulderbadgedad/soulsync:3.7.3 sha256:101a494fa5dffddcc6ec8429efcda57ff6ac4b3f1103dd2daa9e65cdb99f489c
 chicohaager/casadrop:2.5.5 sha256:ecf4fe6b4096c817ada3961210343acff31d7ddc9bf2f39d07d8f2cd94d967bb
 chicohaager/craftsuite:1.0.18 sha256:f5b4b5d78f5545a5d8a6ed390fa88288fb042d4294148bb3911e2e91c3501d68
 chicohaager/superfile-web:1.6.1-r2 sha256:612c2b43036684092097fc113e4e6d5b8559839eab4ae60ad482a7e8f990cee0
