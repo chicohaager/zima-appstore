@@ -36,7 +36,7 @@ name: gitea
 services:
   # ── database ──────────────────────────────────────────────────────────────
   db:
-    image: postgres:17-alpine@sha256:a47ffc115cc828d446c940effea9911ff81d845434449b821e260fbeab6bbf11
+    image: postgres:17-alpine@sha256:a14efa697bb582f59212a4f2005ba9429e8d5d1211c0473420c5355b81413006
     restart: unless-stopped
     environment:
       - POSTGRES_DB=gitea
