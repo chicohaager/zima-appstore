@@ -115,7 +115,7 @@ services:
 
   # ── the panel (nginx + php-fpm + cron + queue worker, all inside) ─────────
   panel:
-    image: ghcr.io/pterodactyl/panel:v1.15.3@sha256:867a0c77c84032cb4d57701326b0a88f0033703363682d75ef788c973b48253f
+    image: ghcr.io/pterodactyl/panel:v1.15.3@sha256:bb17e998d92c408e36c06540f6ec3fc44c521c3823978219e152ac896065fc91
     restart: unless-stopped
     environment:
       # 1. CHANGE THIS — the address you type in the browser, with the port.
@@ -183,7 +183,7 @@ services:
   # Same image as the panel, but the panel's entrypoint (supervisord) is
   # replaced — this container does its work and exits.
   provision:
-    image: ghcr.io/pterodactyl/panel:v1.15.3@sha256:867a0c77c84032cb4d57701326b0a88f0033703363682d75ef788c973b48253f
+    image: ghcr.io/pterodactyl/panel:v1.15.3@sha256:bb17e998d92c408e36c06540f6ec3fc44c521c3823978219e152ac896065fc91
     restart: on-failure
     environment:
       # 2. CHANGE THESE — the first administrator, created once.
