@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T06:11:08Z",
+  "updated_at": "2026-12-21T06:11:51Z",
   "app_count": 14,
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "apps": [
@@ -43,8 +43,8 @@
       "thumbnail": "/apps/io.github.chicohaager.craftsuite/assets/photocraft-demo.webp",
       "compose_url": "/apps/io.github.chicohaager.craftsuite/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.craftsuite/meta.json",
-      "content_hash": "f19f7dea",
-      "version": "1.0.21"
+      "content_hash": "8a0b9837",
+      "version": "1.0.22"
     },
     {
       "id": "io.github.chicohaager.gitea",
@@ -146,7 +146,7 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.movies-cast/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.movies-cast/meta.json",
-      "content_hash": "49f9341c",
+      "content_hash": "e25fa873",
       "version": "0.28.0"
     },
     {
