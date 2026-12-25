@@ -18,13 +18,13 @@
   "title": "Craft Suite",
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "id": "io.github.chicohaager.craftsuite",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "categories": [
     "productivity"
   ],
   "min_memory": 0,
   "min_image_size": {
-    "amd64": 531398060,
-    "arm64": 531607029
+    "amd64": 538634544,
+    "arm64": 538844489
   }
 }

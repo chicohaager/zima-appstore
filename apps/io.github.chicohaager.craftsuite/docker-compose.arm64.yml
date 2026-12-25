@@ -11,7 +11,7 @@ name: craftsuite
 
 services:
   craftsuite:
-    image: chicohaager/craftsuite:1.0.22@sha256:506bab3ad6cc54156ae36c364256d6645bcf3f825f7411114fc48750357229ad
+    image: chicohaager/craftsuite:1.0.23@sha256:b4c7eed998e7a4134ca1e92f03d68a493aa5689ae555198756bd5acfcc35a3cb
     container_name: craftsuite
     restart: unless-stopped
     read_only: true
@@ -28,7 +28,7 @@ services:
 x-casaos:
   main: craftsuite
   id: io.github.chicohaager.craftsuite
-  version: 1.0.22
+  version: 1.0.23
   icon: https://chicohaager.github.io/zima-appstore/apps/io.github.chicohaager.craftsuite/assets/icon.png
   index: /
   port_map: "8088"

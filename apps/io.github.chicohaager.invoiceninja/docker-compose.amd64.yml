@@ -1,7 +1,7 @@
 name: invoiceninja
 services:
   mysql:
-    image: mysql:8@sha256:539c92df902f18a8128404ed8f13ed30a5fb12ae6b0849187aafaa0e278cf7c0
+    image: mysql:8@sha256:5f6879400661ce93f2d9080c9855cb8b3e2a65b1a509986abb21e78f44268b00
     restart: unless-stopped
     environment:
       - MYSQL_DATABASE=ninja
@@ -44,7 +44,7 @@ services:
     networks:
       - invoiceninja-network
   app:
-    image: invoiceninja/invoiceninja-debian:5.14.1@sha256:68983dcbbdf22fc2259f63e4f15a0c49d533dc3cefba17e74a66b2356d2c58d3
+    image: invoiceninja/invoiceninja-debian:5.14.1@sha256:19917158e7a269bfcf6cb10702a623ebc31beb354bad6784bc3d087dea44aa7b
     restart: unless-stopped
     environment:
       - APP_URL=http://REPLACE-WITH-YOUR-ZIMAOS-IP:8012
