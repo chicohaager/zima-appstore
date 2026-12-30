@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T06:11:53Z",
+  "updated_at": "2026-12-30T06:20:42Z",
   "app_count": 14,
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "apps": [
@@ -85,8 +85,8 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.invoiceninja/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.invoiceninja/meta.json",
-      "content_hash": "089dde63",
-      "version": "5.14.1"
+      "content_hash": "ff5ee3d7",
+      "version": "5.14.3"
     },
     {
       "id": "io.github.chicohaager.kopia",

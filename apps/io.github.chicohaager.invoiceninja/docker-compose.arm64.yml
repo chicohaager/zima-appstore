@@ -44,7 +44,7 @@ services:
     networks:
       - invoiceninja-network
   app:
-    image: invoiceninja/invoiceninja-debian:5.14.1@sha256:c3bcd5fce5d00ce9c66d9ab13bb2c743a00e203eb29f1123312fb329c07b2f0d
+    image: invoiceninja/invoiceninja-debian:5.14.3@sha256:ac011371667ac6faf18831bad5a3c2ddf8e210fc83f2ff2f4ffc3bdcbdd9bb86
     restart: unless-stopped
     environment:
       - APP_URL=http://REPLACE-WITH-YOUR-ZIMAOS-IP:8012
@@ -133,4 +133,4 @@ x-casaos:
     custom: Invoice Ninja
   index: /
   port_map: '8012'
-  version: 5.14.1
+  version: 5.14.3
