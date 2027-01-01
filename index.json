@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T06:25:09Z",
+  "updated_at": "2027-01-01T06:06:21Z",
   "app_count": 14,
   "base_url": "https://chicohaager.github.io/zima-appstore",
   "apps": [
@@ -251,8 +251,8 @@
       "thumbnail": "",
       "compose_url": "/apps/io.github.chicohaager.soulsync/docker-compose.yml",
       "meta_url": "/apps/io.github.chicohaager.soulsync/meta.json",
-      "content_hash": "0c51061e",
-      "version": "3.7.5"
+      "content_hash": "df203b85",
+      "version": "3.8.0"
     },
     {
       "id": "io.github.chicohaager.superfile",
